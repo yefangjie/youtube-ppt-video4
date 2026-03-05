@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, initial-scale=1.0">
+    <title>Issue #1: Context Switching</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+    <style>
+        .font-funnel { font-family: 'Funnel Display', sans-serif; }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center bg-gray-100 font-funnel m-0 p-0">
+    <div class="slide-container relative w-[1280px] h-[720px] bg-white overflow-hidden flex flex-col">
+        <div class="flex flex-col flex-1 px-[50px] pt-[20px] relative z-20">
+            <div class="w-full relative z-10">
+                <div class="flex justify-between items-center text-[15px] mx-auto text-black">
+                    <div>2026</div>
+                    <div>- SASTER PODCAST -</div>
+                    <div>AI SERIES</div>
+                </div>
+                <div class="mx-auto h-[1px] outline-1 outline-black mt-[10px]"></div>
+            </div>
+            <div class="mt-[25px] mb-[25px]">
+                <div class="text-[#0048FF] text-[20px] font-bold mb-[5px]">ISSUE #1</div>
+                <h1 class="text-[44px] font-extrabold text-black">Context Switching Becomes Extremely Difficult</h1>
+            </div>
+            <div class="flex-1 flex gap-[30px] relative z-10">
+                <div class="w-[400px] bg-[#0048FF] text-white p-[30px] flex flex-col justify-center">
+                    <div class="text-[80px] font-extrabold mb-[10px]">20+</div>
+                    <p class="text-[20px]">AI agents in production, each functioning differently</p>
+                </div>
+                <div class="flex-1 flex flex-col gap-[15px]">
+                    <div class="border-l-4 border-[#0048FF] pl-[20px]">
+                        <h4 class="text-[20px] font-bold text-black">Different Languages</h4>
+                        <p class="text-[15px] text-gray-600">Agents speak slightly different languages and ingest context differently</p>
+                    </div>
+                    <div class="border-l-4 border-[#0048FF] pl-[20px]">
+                        <h4 class="text-[20px] font-bold text-black">Different Personalities</h4>
+                        <p class="text-[15px] text-gray-600">Each agent has unique personality and wants different things from you</p>
+                    </div>
+                    <div class="border-l-4 border-[#0048FF] pl-[20px]">
+                        <h4 class="text-[20px] font-bold text-black">Different Integrations</h4>
+                        <p class="text-[15px] text-gray-600">Some push to Salesforce, some don't. Some talk to Claude, some don't</p>
+                    </div>
+                    <div class="bg-black text-white p-[20px] mt-[10px]">
+                        <p class="text-[16px] italic">"It's a bit of a hodgepodge today. Like that's the reality of managing all these AI agents in production."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
